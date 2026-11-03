@@ -1,6 +1,6 @@
 package ru.mirea.task2.zad1;
 
-public class testauthor {
+public class TestAuthor {
 
     public static void main(String[] args) {
         Author author = new Author("Иван Петров", "ivan@example.com", "m");
