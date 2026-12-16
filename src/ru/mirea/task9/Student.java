@@ -1,6 +1,6 @@
 package ru.mirea.task9;
 
-public final class Student implements Comparable<Student>, MyComparable<Student> {
+public class Student implements Comparable<Student>, MyComparable<Student> {
     private final int idNumber;
     private final String name;
     private final double gpa;
